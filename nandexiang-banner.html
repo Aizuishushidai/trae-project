@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南嘚香鸡煲 · 主视觉 Banner</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:#100303;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+  }
+
+  /* 画布与原图同比例 2880×832，随容器等比缩放；
+     画面内容全部来自原图，不做任何文字重绘，
+     书法笔触、飞白、描边、标签订字均保持原始像素。 */
+  .banner{
+    position:relative;
+    width:100%;
+    max-width:1440px;
+    aspect-ratio:2880/832;
+    background:#2a0504;
+  }
+  .banner img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    user-select:none;
+    -webkit-user-drag:none;
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <img src="assets/nandexiang-bg.png" alt="南嘚香鸡煲 主视觉">
+</div>
+
+</body>
+</html>
